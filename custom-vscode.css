@@ -1,0 +1,6 @@
+.explorer-folders-view .monaco-icon-label,
+.explorer-folders-view .label-name {
+    font-family: "JetBrainsMono NF", monospace !important;
+    font-weight: 500 !important;
+    font-size: 18px !important;
+}
